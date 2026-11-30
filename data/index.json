@@ -1,6 +1,23 @@
 {
- "lastSync": "2026-11-30T07:51:40.694Z",
+ "lastSync": "2026-11-30T08:26:53.916Z",
  "workouts": [
+  {
+   "id": "F8EF9583-B529-4C64-86A2-488F1A5F76ED",
+   "source": "health-auto-export",
+   "name": "Outdoor Laufen",
+   "type": "Outdoor Laufen",
+   "start": "2026-11-30T07:01:52.000Z",
+   "startLocal": "2026-11-30T07:01:52.000Z",
+   "durationSec": 2603,
+   "elapsedSec": 2680,
+   "distanceM": 5555,
+   "elevationGainM": 11,
+   "avgHr": 147.6,
+   "maxHr": 159,
+   "avgCadence": null,
+   "calories": 529,
+   "hasStreams": true
+  },
   {
    "id": "82F542E0-2E90-4527-91CA-EBA0B45E1CB7",
    "source": "health-auto-export",
