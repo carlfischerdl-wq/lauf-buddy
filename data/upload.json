@@ -1,0 +1,3870 @@
+{
+  "data" : {
+    "workouts" : [
+      {
+        "humidity" : {
+          "qty" : 93,
+          "units" : "%"
+        },
+        "temperature" : {
+          "qty" : 7.3095788955665739,
+          "units" : "degC"
+        },
+        "heartRate" : {
+          "max" : {
+            "units" : "bpm",
+            "qty" : 189
+          },
+          "avg" : {
+            "qty" : 163.4432580793692,
+            "units" : "bpm"
+          },
+          "min" : {
+            "units" : "bpm",
+            "qty" : 100
+          }
+        },
+        "activeEnergyBurned" : {
+          "qty" : 3149.9961287283222,
+          "units" : "kJ"
+        },
+        "id" : "DDC029D3-A0AC-49A0-A604-B142F6E930D7",
+        "events" : [
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 1,
+            "end" : "2026-12-10 15:35:19 +0100",
+            "type" : "segment",
+            "start" : "2026-12-10 15:27:46 +0100",
+            "boundaryKind" : "interval",
+            "typeCode" : 7
+          },
+          {
+            "index" : 2,
+            "type" : "segment",
+            "typeCode" : 7,
+            "boundaryOrigin" : "recordedEvent",
+            "end" : "2026-12-10 15:40:04 +0100",
+            "start" : "2026-12-10 15:27:46 +0100",
+            "boundaryKind" : "interval"
+          },
+          {
+            "start" : "2026-12-10 15:35:19 +0100",
+            "type" : "segment",
+            "typeCode" : 7,
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval",
+            "index" : 3,
+            "end" : "2026-12-10 15:42:46 +0100"
+          },
+          {
+            "end" : "2026-12-10 15:49:50 +0100",
+            "type" : "segment",
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 4,
+            "boundaryKind" : "interval",
+            "typeCode" : 7,
+            "start" : "2026-12-10 15:40:04 +0100"
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "type" : "segment",
+            "index" : 5,
+            "start" : "2026-12-10 15:42:46 +0100",
+            "boundaryKind" : "interval",
+            "typeCode" : 7,
+            "end" : "2026-12-10 15:48:39 +0100"
+          },
+          {
+            "type" : "segment",
+            "boundaryKind" : "interval",
+            "boundaryOrigin" : "recordedEvent",
+            "typeCode" : 7,
+            "start" : "2026-12-10 15:48:39 +0100",
+            "end" : "2026-12-10 15:55:27 +0100",
+            "index" : 6
+          },
+          {
+            "index" : 7,
+            "boundaryKind" : "interval",
+            "boundaryOrigin" : "recordedEvent",
+            "end" : "2026-12-10 16:00:01 +0100",
+            "typeCode" : 7,
+            "type" : "segment",
+            "start" : "2026-12-10 15:49:50 +0100"
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval",
+            "start" : "2026-12-10 15:55:27 +0100",
+            "end" : "2026-12-10 16:00:59 +0100",
+            "typeCode" : 7,
+            "type" : "segment",
+            "index" : 8
+          },
+          {
+            "start" : "2026-12-10 16:00:01 +0100",
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 9,
+            "end" : "2026-12-10 16:10:29 +0100",
+            "boundaryKind" : "interval",
+            "type" : "segment",
+            "typeCode" : 7
+          },
+          {
+            "start" : "2026-12-10 16:00:59 +0100",
+            "boundaryKind" : "interval",
+            "type" : "segment",
+            "index" : 10,
+            "boundaryOrigin" : "recordedEvent",
+            "end" : "2026-12-10 16:07:58 +0100",
+            "typeCode" : 7
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "type" : "segment",
+            "typeCode" : 7,
+            "start" : "2026-12-10 16:07:58 +0100",
+            "end" : "2026-12-10 16:13:37 +0100",
+            "boundaryKind" : "interval",
+            "index" : 11
+          },
+          {
+            "start" : "2026-12-10 16:10:29 +0100",
+            "end" : "2026-12-10 16:20:49 +0100",
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval",
+            "type" : "segment",
+            "typeCode" : 7,
+            "index" : 12
+          },
+          {
+            "boundaryKind" : "interval",
+            "start" : "2026-12-10 16:13:37 +0100",
+            "type" : "segment",
+            "typeCode" : 7,
+            "end" : "2026-12-10 16:20:40 +0100",
+            "index" : 13,
+            "boundaryOrigin" : "recordedEvent"
+          },
+          {
+            "start" : "2026-12-10 16:20:40 +0100",
+            "type" : "segment",
+            "end" : "2026-12-10 16:20:49 +0100",
+            "typeCode" : 7,
+            "index" : 14,
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval"
+          }
+        ],
+        "heartRateData" : [
+          {
+            "Max" : 109,
+            "date" : "2026-12-10 15:27:00 +0100",
+            "units" : "bpm",
+            "Avg" : 103.33333333333333,
+            "Min" : 100,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "Avg" : 134.08333333333334,
+            "Max" : 141,
+            "Min" : 120,
+            "date" : "2026-12-10 15:28:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          },
+          {
+            "Avg" : 144.41666666666666,
+            "units" : "bpm",
+            "Max" : 148,
+            "date" : "2026-12-10 15:29:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "Min" : 141
+          },
+          {
+            "Max" : 150,
+            "source" : "Apple Watch von Carl",
+            "Min" : 143,
+            "Avg" : 146.25,
+            "date" : "2026-12-10 15:30:00 +0100",
+            "units" : "bpm"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Max" : 148,
+            "date" : "2026-12-10 15:31:00 +0100",
+            "Min" : 142,
+            "Avg" : 144.91666666666666
+          },
+          {
+            "Min" : 141,
+            "Max" : 145,
+            "Avg" : 143.16666666666666,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:32:00 +0100",
+            "units" : "bpm"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Avg" : 143.5,
+            "Min" : 140,
+            "date" : "2026-12-10 15:33:00 +0100",
+            "Max" : 147
+          },
+          {
+            "Avg" : 146.08333333333334,
+            "Min" : 144,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Max" : 149,
+            "date" : "2026-12-10 15:34:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 15:35:00 +0100",
+            "Min" : 144,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 145.66666666666666,
+            "units" : "bpm",
+            "Max" : 148
+          },
+          {
+            "Max" : 149,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 143,
+            "date" : "2026-12-10 15:36:00 +0100",
+            "Avg" : 145.75
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 143,
+            "Max" : 148,
+            "date" : "2026-12-10 15:37:00 +0100",
+            "Avg" : 147
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "Min" : 145,
+            "units" : "bpm",
+            "date" : "2026-12-10 15:38:00 +0100",
+            "Avg" : 147.08333333333334,
+            "Max" : 149
+          },
+          {
+            "Avg" : 149.66666666666666,
+            "Max" : 151,
+            "date" : "2026-12-10 15:39:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 148
+          },
+          {
+            "Min" : 146,
+            "Max" : 151,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Avg" : 147.91666666666666,
+            "date" : "2026-12-10 15:40:00 +0100"
+          },
+          {
+            "Avg" : 151.91666666666666,
+            "Min" : 146,
+            "date" : "2026-12-10 15:41:00 +0100",
+            "Max" : 159,
+            "units" : "bpm",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "Min" : 159,
+            "Avg" : 162.25,
+            "units" : "bpm",
+            "date" : "2026-12-10 15:42:00 +0100",
+            "Max" : 172
+          },
+          {
+            "Avg" : 171.58333333333334,
+            "Max" : 174,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 168,
+            "date" : "2026-12-10 15:43:00 +0100"
+          },
+          {
+            "Max" : 176,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "date" : "2026-12-10 15:44:00 +0100",
+            "Min" : 172,
+            "Avg" : 173.25
+          },
+          {
+            "units" : "bpm",
+            "Max" : 179,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 175.75,
+            "date" : "2026-12-10 15:45:00 +0100",
+            "Min" : 174
+          },
+          {
+            "date" : "2026-12-10 15:46:00 +0100",
+            "Max" : 182,
+            "source" : "Apple Watch von Carl",
+            "Min" : 175,
+            "units" : "bpm",
+            "Avg" : 179.33333333333334
+          },
+          {
+            "Avg" : 179.25,
+            "date" : "2026-12-10 15:47:00 +0100",
+            "Min" : 178,
+            "Max" : 181,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          },
+          {
+            "Min" : 184,
+            "Avg" : 185.5,
+            "date" : "2026-12-10 15:48:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Max" : 187
+          },
+          {
+            "Min" : 186,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Max" : 189,
+            "Avg" : 187.58333333333334,
+            "date" : "2026-12-10 15:49:00 +0100"
+          },
+          {
+            "Min" : 186,
+            "Max" : 189,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 187.83333333333334,
+            "units" : "bpm",
+            "date" : "2026-12-10 15:50:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "Avg" : 180.58333333333334,
+            "units" : "bpm",
+            "date" : "2026-12-10 15:51:00 +0100",
+            "Min" : 165,
+            "Max" : 187
+          },
+          {
+            "Avg" : 148,
+            "source" : "Apple Watch von Carl",
+            "Min" : 140,
+            "date" : "2026-12-10 15:52:00 +0100",
+            "Max" : 162,
+            "units" : "bpm"
+          },
+          {
+            "Max" : 151,
+            "Min" : 140,
+            "units" : "bpm",
+            "Avg" : 146.91666666666666,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:53:00 +0100"
+          },
+          {
+            "Avg" : 150.83333333333334,
+            "source" : "Apple Watch von Carl",
+            "Max" : 164,
+            "Min" : 143,
+            "date" : "2026-12-10 15:54:00 +0100",
+            "units" : "bpm"
+          },
+          {
+            "date" : "2026-12-10 15:55:00 +0100",
+            "units" : "bpm",
+            "Max" : 170,
+            "Avg" : 168.16666666666666,
+            "Min" : 166,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "Max" : 171,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:56:00 +0100",
+            "Min" : 166,
+            "Avg" : 168,
+            "units" : "bpm"
+          },
+          {
+            "date" : "2026-12-10 15:57:00 +0100",
+            "Max" : 170,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 162,
+            "Avg" : 168
+          },
+          {
+            "Avg" : 168.16666666666666,
+            "date" : "2026-12-10 15:58:00 +0100",
+            "Min" : 165,
+            "Max" : 174,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          },
+          {
+            "Avg" : 178.41666666666666,
+            "units" : "bpm",
+            "date" : "2026-12-10 15:59:00 +0100",
+            "Min" : 177,
+            "Max" : 180,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "bpm",
+            "date" : "2026-12-10 16:00:00 +0100",
+            "Max" : 180,
+            "Min" : 177,
+            "Avg" : 178.16666666666666,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "Min" : 177,
+            "Avg" : 182.16666666666666,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Max" : 187,
+            "date" : "2026-12-10 16:01:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:02:00 +0100",
+            "Avg" : 184.91666666666666,
+            "units" : "bpm",
+            "Min" : 181,
+            "Max" : 187
+          },
+          {
+            "Avg" : 178.41666666666666,
+            "date" : "2026-12-10 16:03:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Min" : 176,
+            "Max" : 182
+          },
+          {
+            "Min" : 156,
+            "Max" : 176,
+            "date" : "2026-12-10 16:04:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Avg" : 168.33333333333334
+          },
+          {
+            "date" : "2026-12-10 16:05:00 +0100",
+            "units" : "bpm",
+            "Avg" : 146.90909090909091,
+            "Max" : 153,
+            "Min" : 142,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "bpm",
+            "Min" : 137,
+            "Max" : 152,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 145.5,
+            "date" : "2026-12-10 16:06:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:07:00 +0100",
+            "Max" : 163,
+            "Min" : 159,
+            "units" : "bpm",
+            "Avg" : 160.5
+          },
+          {
+            "Avg" : 166.5,
+            "Min" : 163,
+            "Max" : 169,
+            "units" : "bpm",
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:08:00 +0100"
+          },
+          {
+            "Max" : 170,
+            "date" : "2026-12-10 16:09:00 +0100",
+            "units" : "bpm",
+            "Min" : 167,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 169.30769230769232
+          },
+          {
+            "date" : "2026-12-10 16:10:00 +0100",
+            "Min" : 169,
+            "Avg" : 172.41666666666666,
+            "Max" : 179,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          },
+          {
+            "units" : "bpm",
+            "date" : "2026-12-10 16:11:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "Avg" : 183.72727272727272,
+            "Min" : 181,
+            "Max" : 187
+          },
+          {
+            "Max" : 187,
+            "Min" : 185,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:12:00 +0100",
+            "Avg" : 186.23076923076923,
+            "units" : "bpm"
+          },
+          {
+            "Avg" : 187.18181818181819,
+            "source" : "Apple Watch von Carl",
+            "Min" : 184,
+            "Max" : 189,
+            "units" : "bpm",
+            "date" : "2026-12-10 16:13:00 +0100"
+          },
+          {
+            "units" : "bpm",
+            "Max" : 187,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 185.61538461538461,
+            "date" : "2026-12-10 16:14:00 +0100",
+            "Min" : 184
+          },
+          {
+            "Min" : 179,
+            "Max" : 185,
+            "units" : "bpm",
+            "source" : "Apple Watch von Carl",
+            "Avg" : 181.09090909090909,
+            "date" : "2026-12-10 16:15:00 +0100"
+          },
+          {
+            "Min" : 177,
+            "Avg" : 179.07692307692307,
+            "date" : "2026-12-10 16:16:00 +0100",
+            "Max" : 181,
+            "units" : "bpm",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "Min" : 175,
+            "source" : "Apple Watch von Carl",
+            "Avg" : 180.25,
+            "Max" : 184,
+            "units" : "bpm",
+            "date" : "2026-12-10 16:17:00 +0100"
+          },
+          {
+            "Avg" : 152.58333333333334,
+            "Max" : 171,
+            "date" : "2026-12-10 16:18:00 +0100",
+            "Min" : 141,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          },
+          {
+            "Max" : 150,
+            "Min" : 137,
+            "date" : "2026-12-10 16:19:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm",
+            "Avg" : 143.66666666666666
+          },
+          {
+            "Avg" : 145.19999999999999,
+            "date" : "2026-12-10 16:20:00 +0100",
+            "Min" : 140,
+            "Max" : 149,
+            "source" : "Apple Watch von Carl",
+            "units" : "bpm"
+          }
+        ],
+        "maxHeartRate" : {
+          "units" : "bpm",
+          "qty" : 189
+        },
+        "metadata" : {
+          "HKTimeZone" : "Europe\/Berlin"
+        },
+        "activeEnergy" : [
+          {
+            "qty" : 15.325241153507179,
+            "date" : "2026-12-10 15:27:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 45.966739866280996,
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:28:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:29:00 +0100",
+            "units" : "kJ",
+            "qty" : 49.397578310315005
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 50.273983311770422,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:30:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 15:31:00 +0100",
+            "qty" : 50.24521037604174,
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 15:32:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 49.903026333955587
+          },
+          {
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:33:00 +0100",
+            "qty" : 49.245705178898639
+          },
+          {
+            "date" : "2026-12-10 15:34:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "qty" : 48.279191996514946
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:35:00 +0100",
+            "units" : "kJ",
+            "qty" : 50.468690213591053
+          },
+          {
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "qty" : 51.851842436962293,
+            "date" : "2026-12-10 15:36:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 15:37:00 +0100",
+            "units" : "kJ",
+            "qty" : 49.702162918922554,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 52.601026763092626,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:38:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:39:00 +0100",
+            "units" : "kJ",
+            "qty" : 54.470205605265143
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:40:00 +0100",
+            "units" : "kJ",
+            "qty" : 53.186778684353008
+          },
+          {
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:41:00 +0100",
+            "qty" : 55.664425864010532
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 55.43622250653754,
+            "date" : "2026-12-10 15:42:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:43:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 68.707497536753877
+          },
+          {
+            "date" : "2026-12-10 15:44:00 +0100",
+            "qty" : 69.837466406115269,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:45:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 71.503238845016199,
+            "units" : "kJ"
+          },
+          {
+            "qty" : 73.59203283438616,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 15:46:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 73.750214320250777,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:47:00 +0100"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 15:48:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 77.697709641603993
+          },
+          {
+            "date" : "2026-12-10 15:49:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 79.112008074311163
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 79.434673760731002,
+            "date" : "2026-12-10 15:50:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 55.658513604840742,
+            "date" : "2026-12-10 15:51:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 29.660944261117255,
+            "date" : "2026-12-10 15:52:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:53:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "qty" : 46.73892883371451
+          },
+          {
+            "qty" : 56.369902961506604,
+            "date" : "2026-12-10 15:54:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:55:00 +0100",
+            "units" : "kJ",
+            "qty" : 64.608425056292688
+          },
+          {
+            "qty" : 63.279334746132548,
+            "date" : "2026-12-10 15:56:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:57:00 +0100",
+            "qty" : 66.414586826161852,
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 63.539261610548131,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:58:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 15:59:00 +0100",
+            "qty" : 68.558742634011651,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 16:00:00 +0100",
+            "qty" : 73.030571072289078,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 72.628701042722895,
+            "date" : "2026-12-10 16:01:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 77.635821844002095,
+            "date" : "2026-12-10 16:02:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 72.257441571510853,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:03:00 +0100"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 47.069322109874655,
+            "date" : "2026-12-10 16:04:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 39.71731306928789,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:05:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 16:06:00 +0100",
+            "qty" : 33.176911033452299,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 50.180728800486534,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:07:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 56.113521748353662,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:08:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 57.528325819343856,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:09:00 +0100"
+          },
+          {
+            "qty" : 61.674779176548753,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:10:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 16:11:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl",
+            "qty" : 76.580753840549491
+          },
+          {
+            "qty" : 78.206524487954681,
+            "date" : "2026-12-10 16:12:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 16:13:00 +0100",
+            "qty" : 78.958128931851576,
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 77.913278169450592,
+            "date" : "2026-12-10 16:14:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 75.084883412602792,
+            "date" : "2026-12-10 16:15:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 73.625840216982539,
+            "date" : "2026-12-10 16:16:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 51.698427785647574,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:17:00 +0100"
+          },
+          {
+            "qty" : 38.633518622669364,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:18:00 +0100"
+          },
+          {
+            "qty" : 43.896108431518378,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:19:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 33.538865339386817,
+            "date" : "2026-12-10 16:20:00 +0100",
+            "units" : "kJ"
+          }
+        ],
+        "end" : "2026-12-10 16:20:52 +0100",
+        "name" : "Outdoor Laufen",
+        "avgHeartRate" : {
+          "units" : "bpm",
+          "qty" : 163.4432580793692
+        },
+        "estimatedEffortScore" : {
+          "qty" : 6,
+          "units" : "appleEffortScore"
+        },
+        "basalEnergy" : [
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 15:27:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 7.6576111671207387
+          },
+          {
+            "date" : "2026-12-10 15:28:00 +0100",
+            "qty" : 8.3486605698344043,
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 8.349157047189065,
+            "date" : "2026-12-10 15:29:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 15:30:00 +0100",
+            "qty" : 8.3495579208078468,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 8.3498201787931663,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:31:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:32:00 +0100",
+            "units" : "kJ",
+            "qty" : 8.349945982237621
+          },
+          {
+            "units" : "kJ",
+            "qty" : 8.3500114563922203,
+            "date" : "2026-12-10 15:33:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "qty" : 8.3500858697264846,
+            "date" : "2026-12-10 15:34:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 8.3501500186806936,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:35:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 8.350137318857394,
+            "date" : "2026-12-10 15:36:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3501832975943078,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:37:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3502379783796918,
+            "date" : "2026-12-10 15:38:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 15:39:00 +0100",
+            "qty" : 8.350279893731134,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:40:00 +0100",
+            "units" : "kJ",
+            "qty" : 8.3503748560815918
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:41:00 +0100",
+            "qty" : 8.3504524415637924,
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.350525842556964,
+            "date" : "2026-12-10 15:42:00 +0100"
+          },
+          {
+            "qty" : 8.3506139395390573,
+            "date" : "2026-12-10 15:43:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:44:00 +0100",
+            "qty" : 8.3506347885103924,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 8.3506563656043653,
+            "date" : "2026-12-10 15:45:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 8.3506652825327805,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:46:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 15:47:00 +0100",
+            "qty" : 8.3507415443677573
+          },
+          {
+            "qty" : 8.3509216295029312,
+            "units" : "kJ",
+            "date" : "2026-12-10 15:48:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 15:49:00 +0100",
+            "qty" : 8.3511300248181257,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 8.3513328366213369,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:50:00 +0100"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3514305086216662,
+            "date" : "2026-12-10 15:51:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 15:52:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3513027828341038
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 15:53:00 +0100",
+            "qty" : 8.3512230457529437
+          },
+          {
+            "date" : "2026-12-10 15:54:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3511616009861207
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3513044577209694,
+            "date" : "2026-12-10 15:55:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3514638510886847,
+            "date" : "2026-12-10 15:56:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 15:57:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3514963741245296
+          },
+          {
+            "qty" : 8.3515137483708113,
+            "date" : "2026-12-10 15:58:00 +0100",
+            "units" : "kJ",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 15:59:00 +0100",
+            "qty" : 8.351539861764202,
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3515990023391709,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:00:00 +0100"
+          },
+          {
+            "qty" : 8.3515654307011573,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:01:00 +0100"
+          },
+          {
+            "qty" : 8.3515567671744559,
+            "date" : "2026-12-10 16:02:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 8.3515585936683063,
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:03:00 +0100",
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 16:04:00 +0100",
+            "qty" : 8.351537902175588,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "qty" : 8.3513879024277244,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:05:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 16:06:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3512893938713368
+          },
+          {
+            "units" : "kJ",
+            "qty" : 8.3513094574103093,
+            "date" : "2026-12-10 16:07:00 +0100",
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 16:08:00 +0100",
+            "qty" : 8.3515764615644557,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:09:00 +0100",
+            "units" : "kJ",
+            "qty" : 8.3518002534272924
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "date" : "2026-12-10 16:10:00 +0100",
+            "qty" : 8.3519433338639111,
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 16:11:00 +0100",
+            "units" : "kJ",
+            "qty" : 8.3520064386710047,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 16:12:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3520353349710312,
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 16:13:00 +0100",
+            "qty" : 8.3520499376405564,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "qty" : 8.3520387461654977,
+            "units" : "kJ",
+            "date" : "2026-12-10 16:14:00 +0100"
+          },
+          {
+            "date" : "2026-12-10 16:15:00 +0100",
+            "qty" : 8.3519897340046132,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "date" : "2026-12-10 16:16:00 +0100",
+            "qty" : 8.3519383096157558
+          },
+          {
+            "date" : "2026-12-10 16:17:00 +0100",
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3518816542496221
+          },
+          {
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ",
+            "qty" : 8.3517343216847539,
+            "date" : "2026-12-10 16:18:00 +0100"
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 16:19:00 +0100",
+            "qty" : 8.3516449255065588,
+            "source" : "Apple Watch von Carl"
+          },
+          {
+            "date" : "2026-12-10 16:20:00 +0100",
+            "qty" : 7.3127596165589006,
+            "source" : "Apple Watch von Carl",
+            "units" : "kJ"
+          }
+        ],
+        "activities" : [
+          {
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "boundaryOrigin" : "recordedActivity",
+            "elapsedDuration" : 810.00055301189423,
+            "boundaryKind" : "interval",
+            "duration" : 810.00055301189423,
+            "activityTypeCode" : 37,
+            "id" : "69D14D01-22F9-46AE-A896-5639AE238A0A",
+            "activeDuration" : 810.00055301189423,
+            "metrics" : {
+              "speed" : {
+                "qty" : 2.1794464563611733,
+                "units" : "m\/s",
+                "origin" : "activeTimeCalculation"
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "origin" : "activityStatistics",
+                "qty" : 162.50334576226678
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 100
+              },
+              "heartRateAverage" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 144.55005827505829
+              },
+              "paceMile" : {
+                "qty" : 738.41869127034101,
+                "units" : "s\/mi",
+                "origin" : "activeTimeCalculation"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "qty" : 151,
+                "origin" : "activityStatistics"
+              },
+              "paceKilometre" : {
+                "qty" : 458.83210256498364,
+                "units" : "s\/km",
+                "origin" : "activeTimeCalculation"
+              },
+              "distance" : {
+                "origin" : "activityStatistics",
+                "qty" : 1765.3528349123635,
+                "units" : "m"
+              }
+            },
+            "end" : "2026-12-10 15:41:16 +0100",
+            "index" : 1,
+            "start" : "2026-12-10 15:27:46 +0100",
+            "activityType" : "running",
+            "metadata" : {
+              "WOIntervalStepSuccessful" : true,
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "WOIntervalStepKeyPath" : "0.0.0",
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "WOIntervalStepAdvancementReason" : "goalAchieved"
+            }
+          },
+          {
+            "elapsedDuration" : 600.00003802776337,
+            "metrics" : {
+              "paceKilometre" : {
+                "qty" : 347.01882049278549,
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/km"
+              },
+              "activeEnergy" : {
+                "origin" : "activityStatistics",
+                "qty" : 170.04443092071898,
+                "units" : "kcal"
+              },
+              "speed" : {
+                "origin" : "activeTimeCalculation",
+                "qty" : 2.8816880841792551,
+                "units" : "m\/s"
+              },
+              "heartRateMaximum" : {
+                "origin" : "activityStatistics",
+                "qty" : 189,
+                "units" : "bpm"
+              },
+              "paceMile" : {
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/mi",
+                "qty" : 558.47265664714143
+              },
+              "heartRateAverage" : {
+                "qty" : 176.51264568764566,
+                "origin" : "activityStatistics",
+                "units" : "bpm"
+              },
+              "distance" : {
+                "origin" : "activityStatistics",
+                "qty" : 1729.0129600917057,
+                "units" : "m"
+              },
+              "heartRateMinimum" : {
+                "origin" : "activityStatistics",
+                "qty" : 146,
+                "units" : "bpm"
+              }
+            },
+            "activityTypeCode" : 37,
+            "end" : "2026-12-10 15:51:16 +0100",
+            "start" : "2026-12-10 15:41:16 +0100",
+            "index" : 2,
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "boundaryOrigin" : "recordedActivity",
+            "activityType" : "running",
+            "metadata" : {
+              "WOIntervalStepSuccessful" : true,
+              "WOIntervalStepKeyPath" : "1.0.0",
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0
+            },
+            "boundaryKind" : "interval",
+            "duration" : 600.00003802776337,
+            "activeDuration" : 600.00003802776337,
+            "id" : "502F17E9-05F0-4915-95F9-AD7718E9D094"
+          },
+          {
+            "metrics" : {
+              "heartRateAverage" : {
+                "qty" : 154.97222222222223,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "qty" : 140,
+                "origin" : "activityStatistics"
+              },
+              "speed" : {
+                "qty" : 1.6486507963876673,
+                "units" : "m\/s",
+                "origin" : "activeTimeCalculation"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 187
+              },
+              "distance" : {
+                "qty" : 296.7570378107589,
+                "origin" : "activityStatistics",
+                "units" : "m"
+              },
+              "paceKilometre" : {
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/km",
+                "qty" : 606.55658687157052
+              },
+              "paceMile" : {
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/mi",
+                "qty" : 976.15820374224063
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "origin" : "activityStatistics",
+                "qty" : 29.69801185900311
+              }
+            },
+            "activeDuration" : 179.99993598461151,
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "activityTypeCode" : 37,
+            "end" : "2026-12-10 15:54:16 +0100",
+            "boundaryKind" : "interval",
+            "activityType" : "running",
+            "start" : "2026-12-10 15:51:16 +0100",
+            "boundaryOrigin" : "recordedActivity",
+            "metadata" : {
+              "WOIntervalStepKeyPath" : "1.0.1",
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "WOIntervalStepSuccessful" : true
+            },
+            "elapsedDuration" : 179.99993598461151,
+            "duration" : 179.99993598461151,
+            "id" : "0DB79ADA-3261-4131-8EE4-518D8C47DA75",
+            "index" : 3
+          },
+          {
+            "boundaryOrigin" : "recordedActivity",
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "activeDuration" : 600.00034892559052,
+            "activityType" : "running",
+            "metrics" : {
+              "paceKilometre" : {
+                "qty" : 340.64962194508388,
+                "units" : "s\/km",
+                "origin" : "activeTimeCalculation"
+              },
+              "distance" : {
+                "qty" : 1761.3415963876118,
+                "units" : "m",
+                "origin" : "activityStatistics"
+              },
+              "heartRateMaximum" : {
+                "qty" : 187,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              },
+              "paceMile" : {
+                "qty" : 548.2224251795891,
+                "units" : "s\/mi",
+                "origin" : "activeTimeCalculation"
+              },
+              "speed" : {
+                "origin" : "activeTimeCalculation",
+                "qty" : 2.9355676201549108,
+                "units" : "m\/s"
+              },
+              "heartRateAverage" : {
+                "units" : "bpm",
+                "qty" : 173.26713286713286,
+                "origin" : "activityStatistics"
+              },
+              "heartRateMinimum" : {
+                "qty" : 143,
+                "origin" : "activityStatistics",
+                "units" : "bpm"
+              },
+              "activeEnergy" : {
+                "qty" : 163.3924910107043,
+                "units" : "kcal",
+                "origin" : "activityStatistics"
+              }
+            },
+            "duration" : 600.00034892559052,
+            "index" : 4,
+            "end" : "2026-12-10 16:04:16 +0100",
+            "metadata" : {
+              "WOIntervalStepSuccessful" : true,
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "WOIntervalStepKeyPath" : "1.1.0"
+            },
+            "start" : "2026-12-10 15:54:16 +0100",
+            "boundaryKind" : "interval",
+            "id" : "A22AFAD7-F2B2-4292-86AD-2228C9D35492",
+            "elapsedDuration" : 600.00034892559052,
+            "activityTypeCode" : 37
+          },
+          {
+            "elapsedDuration" : 179.99960708618164,
+            "activityType" : "running",
+            "end" : "2026-12-10 16:07:16 +0100",
+            "boundaryKind" : "interval",
+            "activeDuration" : 179.99960708618164,
+            "id" : "FCA99EAC-DDB0-40F1-B134-813B3C9AE9EE",
+            "index" : 5,
+            "activityTypeCode" : 37,
+            "start" : "2026-12-10 16:04:16 +0100",
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "metrics" : {
+              "paceMile" : {
+                "units" : "s\/mi",
+                "qty" : 868.18842245127132,
+                "origin" : "activeTimeCalculation"
+              },
+              "paceKilometre" : {
+                "qty" : 539.4672751451966,
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/km"
+              },
+              "speed" : {
+                "qty" : 1.8536805587157292,
+                "origin" : "activeTimeCalculation",
+                "units" : "m\/s"
+              },
+              "heartRateAverage" : {
+                "qty" : 148.51981351981348,
+                "origin" : "activityStatistics",
+                "units" : "bpm"
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "qty" : 27.206511897502683,
+                "origin" : "activityStatistics"
+              },
+              "distance" : {
+                "qty" : 333.66177223212492,
+                "units" : "m",
+                "origin" : "activityStatistics"
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 137
+              },
+              "heartRateMaximum" : {
+                "qty" : 173,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              }
+            },
+            "duration" : 179.99960708618164,
+            "metadata" : {
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "WOIntervalStepKeyPath" : "1.1.1",
+              "WOIntervalStepSuccessful" : true
+            },
+            "boundaryOrigin" : "recordedActivity"
+          },
+          {
+            "boundaryOrigin" : "recordedActivity",
+            "index" : 6,
+            "activityTypeCode" : 37,
+            "start" : "2026-12-10 16:07:16 +0100",
+            "metrics" : {
+              "distance" : {
+                "origin" : "activityStatistics",
+                "qty" : 1756.9083152348223,
+                "units" : "m"
+              },
+              "paceKilometre" : {
+                "origin" : "activeTimeCalculation",
+                "qty" : 341.50914864074667,
+                "units" : "s\/km"
+              },
+              "paceMile" : {
+                "qty" : 549.60569931009388,
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/mi"
+              },
+              "activeEnergy" : {
+                "qty" : 165.76529018818957,
+                "origin" : "activityStatistics",
+                "units" : "kcal"
+              },
+              "heartRateAverage" : {
+                "qty" : 178.14270396270399,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 159
+              },
+              "speed" : {
+                "qty" : 2.9281792419914296,
+                "units" : "m\/s",
+                "origin" : "activeTimeCalculation"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 189
+              }
+            },
+            "metadata" : {
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "WOIntervalStepSuccessful" : true,
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "WOIntervalStepKeyPath" : "1.2.0"
+            },
+            "boundaryKind" : "interval",
+            "duration" : 600.00026297569275,
+            "activeDuration" : 600.00026297569275,
+            "elapsedDuration" : 600.00026297569275,
+            "activityType" : "running",
+            "end" : "2026-12-10 16:17:16 +0100",
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "id" : "BE5299C7-A901-4461-838A-BE5F85301AB7"
+          },
+          {
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "start" : "2026-12-10 16:17:16 +0100",
+            "elapsedDuration" : 179.99992692470551,
+            "activityTypeCode" : 37,
+            "activeDuration" : 179.99992692470551,
+            "end" : "2026-12-10 16:20:16 +0100",
+            "index" : 7,
+            "metrics" : {
+              "paceKilometre" : {
+                "origin" : "activeTimeCalculation",
+                "qty" : 574.88501672104269,
+                "units" : "s\/km"
+              },
+              "speed" : {
+                "units" : "m\/s",
+                "qty" : 1.7394782798544222,
+                "origin" : "activeTimeCalculation"
+              },
+              "distance" : {
+                "units" : "m",
+                "origin" : "activityStatistics",
+                "qty" : 313.10596326090842
+              },
+              "activeEnergy" : {
+                "origin" : "activityStatistics",
+                "qty" : 29.766733760071318,
+                "units" : "kcal"
+              },
+              "heartRateMinimum" : {
+                "origin" : "activityStatistics",
+                "qty" : 137,
+                "units" : "bpm"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 184
+              },
+              "heartRateAverage" : {
+                "qty" : 154.82031857031859,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              },
+              "paceMile" : {
+                "qty" : 925.18775234990972,
+                "units" : "s\/mi",
+                "origin" : "activeTimeCalculation"
+              }
+            },
+            "metadata" : {
+              "WOIntervalStepSuccessful" : true,
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1,
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "WOIntervalStepAdvancementReason" : "goalAchieved",
+              "WOIntervalStepKeyPath" : "1.2.1"
+            },
+            "boundaryKind" : "interval",
+            "duration" : 179.99992692470551,
+            "activityType" : "running",
+            "boundaryOrigin" : "recordedActivity",
+            "id" : "05C05D9F-7D80-43F5-9158-44A105EB8DD0"
+          },
+          {
+            "duration" : 36.229878067970276,
+            "activityType" : "running",
+            "elapsedDuration" : 36.229878067970276,
+            "activeDuration" : 36.229878067970276,
+            "boundaryKind" : "interval",
+            "index" : 8,
+            "end" : "2026-12-10 16:20:52 +0100",
+            "id" : "1BE16000-9407-4A85-9CAD-0100B4C3A8B7",
+            "start" : "2026-12-10 16:20:16 +0100",
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "outdoor"
+            },
+            "metadata" : {
+              "WOIntervalStepKeyPath" : "2.0.0",
+              "_HKPrivateWorkoutHeartRateZonesConfigurationType" : 0,
+              "_HKPrivateWorkoutHeartRateZonesVersion" : 1
+            },
+            "metrics" : {
+              "heartRateMinimum" : {
+                "origin" : "activityStatistics",
+                "units" : "bpm",
+                "qty" : 140
+              },
+              "paceKilometre" : {
+                "qty" : 696.50284516359443,
+                "units" : "s\/km",
+                "origin" : "activeTimeCalculation"
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "qty" : 4.4903281790557896,
+                "origin" : "activityStatistics"
+              },
+              "paceMile" : {
+                "qty" : 1120.9126748469598,
+                "origin" : "activeTimeCalculation",
+                "units" : "s\/mi"
+              },
+              "heartRateAverage" : {
+                "qty" : 146,
+                "origin" : "activityStatistics",
+                "units" : "bpm"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "qty" : 149,
+                "origin" : "activityStatistics"
+              },
+              "speed" : {
+                "origin" : "activeTimeCalculation",
+                "units" : "m\/s",
+                "qty" : 1.4357443145334463
+              },
+              "distance" : {
+                "units" : "m",
+                "qty" : 52.016841452328322,
+                "origin" : "activityStatistics"
+              }
+            },
+            "boundaryOrigin" : "recordedActivity",
+            "activityTypeCode" : 37
+          }
+        ],
+        "totalEnergy" : {
+          "units" : "kJ",
+          "qty" : 3599.2196567283222
+        },
+        "start" : "2026-12-10 15:27:46 +0100",
+        "speed" : {
+          "units" : "km\/hr",
+          "qty" : 9.0481105794084602
+        },
+        "source" : {
+          "identifier" : "com.apple.health.F28D9745-57AF-4190-A539-0355AA88DA0F",
+          "name" : "Apple Watch von Carl"
+        },
+        "distance" : {
+          "units" : "km",
+          "qty" : 8.0081573213826243
+        },
+        "location" : "Outdoor",
+        "duration" : 3186.2305510044098,
+        "intensity" : {
+          "units" : "kcal\/hr·kg",
+          "qty" : 10.462098529383491
+        },
+        "splits" : [
+          {
+            "boundaryOrigin" : "distanceInterpolation",
+            "targetDistance" : {
+              "units" : "km",
+              "qty" : 1
+            },
+            "activityId" : "69D14D01-22F9-46AE-A896-5639AE238A0A",
+            "distanceType" : "walkingRunning",
+            "items" : [
+              {
+                "index" : 1,
+                "metrics" : {
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 452.54385995864868
+                  },
+                  "activeEnergy" : {
+                    "qty" : 87.995526964305597,
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 452.54385995864868
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 100,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 90
+                  },
+                  "distance" : {
+                    "coveredDuration" : 452.54385995864868,
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "qty" : 1000
+                  },
+                  "paceMile" : {
+                    "qty" : 728.29874576129146,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 90,
+                    "qty" : 150,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "speed" : {
+                    "qty" : 2.2097305664281364,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 90,
+                    "units" : "bpm",
+                    "qty" : 141.92222222222222
+                  }
+                },
+                "activeDuration" : 452.54385995864868,
+                "boundaryOrigin" : "distanceInterpolation",
+                "end" : "2026-12-10 15:35:19 +0100",
+                "start" : "2026-12-10 15:27:46 +0100",
+                "elapsedDuration" : 452.54385995864868,
+                "boundaryKind" : "interval",
+                "isPartial" : false
+              },
+              {
+                "activeDuration" : 357.45669305324554,
+                "isPartial" : true,
+                "elapsedDuration" : 357.45669305324554,
+                "index" : 2,
+                "start" : "2026-12-10 15:35:19 +0100",
+                "metrics" : {
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 2.1411064606876975
+                  },
+                  "activeEnergy" : {
+                    "coveredDuration" : 357.45669305324554,
+                    "units" : "kcal",
+                    "qty" : 74.50781879796115,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 72,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 151
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "coveredDuration" : 357.45669305324554,
+                    "qty" : 765.35283491236328,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "qty" : 467.04823807724722,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 143,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 72,
+                    "units" : "bpm"
+                  },
+                  "paceMile" : {
+                    "qty" : 751.6412796601893,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "qty" : 147.38888888888889,
+                    "sampleCount" : 72,
+                    "units" : "bpm"
+                  }
+                },
+                "end" : "2026-12-10 15:41:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation",
+                "boundaryKind" : "interval"
+              }
+            ]
+          },
+          {
+            "distanceType" : "walkingRunning",
+            "activityId" : "69D14D01-22F9-46AE-A896-5639AE238A0A",
+            "items" : [
+              {
+                "boundaryKind" : "interval",
+                "boundaryOrigin" : "distanceInterpolation",
+                "end" : "2026-12-10 15:40:04 +0100",
+                "elapsedDuration" : 737.54261040687561,
+                "index" : 1,
+                "start" : "2026-12-10 15:27:46 +0100",
+                "activeDuration" : 737.54261040687561,
+                "metrics" : {
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 100,
+                    "sampleCount" : 147
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 143.95238095238096,
+                    "units" : "bpm",
+                    "sampleCount" : 147,
+                    "origin" : "sampleSummary"
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 737.54261040687561,
+                    "units" : "s\/mi"
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "qty" : 458.28773115435581,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "activeEnergy" : {
+                    "qty" : 147.10024000706812,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 737.54261040687561,
+                    "units" : "kcal"
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "qty" : 2.1820352848660272,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "distance" : {
+                    "coveredDuration" : 737.54261040687561,
+                    "units" : "m",
+                    "qty" : 1609.3440000000001,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 147,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 151
+                  }
+                },
+                "isPartial" : false
+              },
+              {
+                "boundaryOrigin" : "distanceInterpolation",
+                "end" : "2026-12-10 15:41:16 +0100",
+                "boundaryKind" : "interval",
+                "activeDuration" : 72.457942605018616,
+                "metrics" : {
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 15,
+                    "qty" : 148.26666666666668,
+                    "units" : "bpm"
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "qty" : 464.44768750257873,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "qty" : 156.00883491236311,
+                    "coveredDuration" : 72.457942605018616
+                  },
+                  "activeEnergy" : {
+                    "qty" : 15.403105755198624,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 72.457942605018616,
+                    "units" : "kcal"
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 146,
+                    "sampleCount" : 15
+                  },
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "qty" : 151,
+                    "sampleCount" : 15,
+                    "origin" : "sampleSummary"
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 747.45609919615015
+                  },
+                  "speed" : {
+                    "qty" : 2.153095013514192,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "index" : 2,
+                "start" : "2026-12-10 15:40:04 +0100",
+                "elapsedDuration" : 72.457942605018616,
+                "isPartial" : true
+              }
+            ],
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "mi"
+            },
+            "boundaryOrigin" : "distanceInterpolation"
+          },
+          {
+            "activityId" : "502F17E9-05F0-4915-95F9-AD7718E9D094",
+            "distanceType" : "walkingRunning",
+            "items" : [
+              {
+                "isPartial" : false,
+                "metrics" : {
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 2.7470730048717473
+                  },
+                  "paceMile" : {
+                    "qty" : 585.83954527088929,
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/mi"
+                  },
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 73,
+                    "units" : "bpm",
+                    "qty" : 170.39726027397259
+                  },
+                  "heartRateMinimum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 146,
+                    "sampleCount" : 73
+                  },
+                  "distance" : {
+                    "qty" : 1000,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 364.02381670475006,
+                    "units" : "m"
+                  },
+                  "activeEnergy" : {
+                    "units" : "kcal",
+                    "qty" : 96.841566532389436,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 364.02381670475006
+                  },
+                  "paceKilometre" : {
+                    "qty" : 364.02381670475006,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 73,
+                    "units" : "bpm",
+                    "qty" : 182,
+                    "origin" : "sampleSummary"
+                  }
+                },
+                "end" : "2026-12-10 15:47:20 +0100",
+                "elapsedDuration" : 364.02381670475006,
+                "start" : "2026-12-10 15:41:16 +0100",
+                "activeDuration" : 364.02381670475006,
+                "index" : 1,
+                "boundaryOrigin" : "distanceInterpolation",
+                "boundaryKind" : "interval"
+              },
+              {
+                "start" : "2026-12-10 15:47:20 +0100",
+                "end" : "2026-12-10 15:51:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation",
+                "index" : 2,
+                "boundaryKind" : "interval",
+                "activeDuration" : 235.97622132301331,
+                "metrics" : {
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/mi",
+                    "qty" : 520.9330104105295
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "qty" : 729.01296009170574,
+                    "coveredDuration" : 235.97622132301331
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/km",
+                    "qty" : 323.69276575457428
+                  },
+                  "activeEnergy" : {
+                    "qty" : 73.202864388329999,
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 235.97622132301331
+                  },
+                  "heartRateMinimum" : {
+                    "sampleCount" : 47,
+                    "qty" : 178,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm"
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 185.59574468085106,
+                    "units" : "bpm",
+                    "sampleCount" : 47,
+                    "origin" : "sampleSummary"
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 47,
+                    "units" : "bpm",
+                    "qty" : 189
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "qty" : 3.0893492403787786,
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "elapsedDuration" : 235.97622132301331,
+                "isPartial" : true
+              }
+            ],
+            "boundaryOrigin" : "distanceInterpolation",
+            "targetDistance" : {
+              "units" : "km",
+              "qty" : 1
+            }
+          },
+          {
+            "distanceType" : "walkingRunning",
+            "boundaryOrigin" : "distanceInterpolation",
+            "items" : [
+              {
+                "boundaryOrigin" : "distanceInterpolation",
+                "metrics" : {
+                  "speed" : {
+                    "qty" : 2.8565707380379806,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 113,
+                    "qty" : 189
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 563.38321280479431
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 350.07009862701466,
+                    "units" : "s\/km"
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 113,
+                    "qty" : 146,
+                    "units" : "bpm"
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 563.38321280479431,
+                    "qty" : 1609.3440000000001
+                  },
+                  "activeEnergy" : {
+                    "qty" : 158.56167072777811,
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 563.38321280479431
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 175.7079646017699,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "sampleCount" : 113
+                  }
+                },
+                "elapsedDuration" : 563.38321280479431,
+                "start" : "2026-12-10 15:41:16 +0100",
+                "index" : 1,
+                "end" : "2026-12-10 15:50:40 +0100",
+                "activeDuration" : 563.38321280479431,
+                "boundaryKind" : "interval",
+                "isPartial" : false
+              },
+              {
+                "index" : 2,
+                "isPartial" : true,
+                "boundaryOrigin" : "distanceInterpolation",
+                "activeDuration" : 36.616825222969055,
+                "end" : "2026-12-10 15:51:16 +0100",
+                "boundaryKind" : "interval",
+                "metrics" : {
+                  "heartRateMaximum" : {
+                    "qty" : 187,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 7,
+                    "units" : "bpm"
+                  },
+                  "distance" : {
+                    "qty" : 119.66896009170576,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 36.616825222969055,
+                    "units" : "m"
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "qty" : 492.43402739085292,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "sampleCount" : 7,
+                    "qty" : 186
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 7,
+                    "origin" : "sampleSummary",
+                    "qty" : 186.71428571428572
+                  },
+                  "speed" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "m\/s",
+                    "qty" : 3.2681413356568019
+                  },
+                  "paceKilometre" : {
+                    "qty" : 305.98431869808621,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 36.616825222969055,
+                    "units" : "kcal",
+                    "qty" : 11.482760192941328
+                  }
+                },
+                "start" : "2026-12-10 15:50:40 +0100",
+                "elapsedDuration" : 36.616825222969055
+              }
+            ],
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "mi"
+            },
+            "activityId" : "502F17E9-05F0-4915-95F9-AD7718E9D094"
+          },
+          {
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "km"
+            },
+            "distanceType" : "walkingRunning",
+            "items" : [
+              {
+                "elapsedDuration" : 179.99993598461151,
+                "isPartial" : true,
+                "activeDuration" : 179.99993598461151,
+                "index" : 1,
+                "metrics" : {
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 29.698011859003032,
+                    "units" : "kcal",
+                    "coveredDuration" : 179.99993598461151
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 976.15820374224063,
+                    "units" : "s\/mi"
+                  },
+                  "distance" : {
+                    "qty" : 296.7570378107589,
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "coveredDuration" : 179.99993598461151
+                  },
+                  "heartRateMinimum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "qty" : 140
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "qty" : 154.97222222222223,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 606.55658687157052
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 36,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 187
+                  },
+                  "speed" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 1.6486507963876673,
+                    "units" : "m\/s"
+                  }
+                },
+                "end" : "2026-12-10 15:54:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation",
+                "start" : "2026-12-10 15:51:16 +0100",
+                "boundaryKind" : "interval"
+              }
+            ],
+            "activityId" : "0DB79ADA-3261-4131-8EE4-518D8C47DA75",
+            "boundaryOrigin" : "distanceInterpolation"
+          },
+          {
+            "targetDistance" : {
+              "units" : "mi",
+              "qty" : 1
+            },
+            "distanceType" : "walkingRunning",
+            "items" : [
+              {
+                "index" : 1,
+                "end" : "2026-12-10 15:54:16 +0100",
+                "boundaryKind" : "interval",
+                "isPartial" : true,
+                "start" : "2026-12-10 15:51:16 +0100",
+                "elapsedDuration" : 179.99993598461151,
+                "boundaryOrigin" : "distanceInterpolation",
+                "metrics" : {
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 606.55658687157052
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "qty" : 976.15820374224063,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "activeEnergy" : {
+                    "coveredDuration" : 179.99993598461151,
+                    "qty" : 29.698011859003032,
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "kcal"
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 154.97222222222223,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "qty" : 296.7570378107589,
+                    "coveredDuration" : 179.99993598461151
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "units" : "bpm",
+                    "qty" : 187
+                  },
+                  "heartRateMinimum" : {
+                    "units" : "bpm",
+                    "qty" : 140,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36
+                  },
+                  "speed" : {
+                    "qty" : 1.6486507963876673,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "activeDuration" : 179.99993598461151
+              }
+            ],
+            "activityId" : "0DB79ADA-3261-4131-8EE4-518D8C47DA75",
+            "boundaryOrigin" : "distanceInterpolation"
+          },
+          {
+            "activityId" : "A22AFAD7-F2B2-4292-86AD-2228C9D35492",
+            "boundaryOrigin" : "distanceInterpolation",
+            "distanceType" : "walkingRunning",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "km"
+            },
+            "items" : [
+              {
+                "isPartial" : false,
+                "end" : "2026-12-10 15:59:49 +0100",
+                "boundaryKind" : "interval",
+                "index" : 1,
+                "activeDuration" : 332.66346299648285,
+                "elapsedDuration" : 332.66346299648285,
+                "metrics" : {
+                  "activeEnergy" : {
+                    "qty" : 85.02493451747165,
+                    "coveredDuration" : 332.66346299648285,
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "distance" : {
+                    "coveredDuration" : 332.66346299648285,
+                    "qty" : 1000,
+                    "units" : "m",
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "heartRateMinimum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 143,
+                    "sampleCount" : 67
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 67,
+                    "qty" : 167.59701492537314,
+                    "origin" : "sampleSummary"
+                  },
+                  "paceKilometre" : {
+                    "qty" : 332.66346299648285,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 67,
+                    "units" : "bpm",
+                    "qty" : 180,
+                    "origin" : "sampleSummary"
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 3.0060409730375852
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 535.36994819261167
+                  }
+                },
+                "boundaryOrigin" : "distanceInterpolation",
+                "start" : "2026-12-10 15:54:16 +0100"
+              },
+              {
+                "elapsedDuration" : 267.33688592910767,
+                "index" : 2,
+                "start" : "2026-12-10 15:59:49 +0100",
+                "activeDuration" : 267.33688592910767,
+                "metrics" : {
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 761.34159638761196,
+                    "units" : "m",
+                    "coveredDuration" : 267.33688592910767
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 167,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "sampleCount" : 54
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 351.13920899312313
+                  },
+                  "activeEnergy" : {
+                    "qty" : 78.367556493232144,
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "kcal",
+                    "coveredDuration" : 267.33688592910767
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 565.10377915782874,
+                    "units" : "s\/mi"
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 54,
+                    "qty" : 180.07407407407408,
+                    "origin" : "sampleSummary"
+                  },
+                  "heartRateMaximum" : {
+                    "qty" : 187,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 54,
+                    "units" : "bpm"
+                  },
+                  "speed" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 2.8478733630102369,
+                    "units" : "m\/s"
+                  }
+                },
+                "boundaryOrigin" : "distanceInterpolation",
+                "end" : "2026-12-10 16:04:16 +0100",
+                "boundaryKind" : "interval",
+                "isPartial" : true
+              }
+            ]
+          },
+          {
+            "activityId" : "A22AFAD7-F2B2-4292-86AD-2228C9D35492",
+            "targetDistance" : {
+              "units" : "mi",
+              "qty" : 1
+            },
+            "boundaryOrigin" : "distanceInterpolation",
+            "distanceType" : "walkingRunning",
+            "items" : [
+              {
+                "elapsedDuration" : 546.31950509548187,
+                "isPartial" : false,
+                "boundaryOrigin" : "distanceInterpolation",
+                "end" : "2026-12-10 16:03:22 +0100",
+                "start" : "2026-12-10 15:54:16 +0100",
+                "index" : 1,
+                "boundaryKind" : "interval",
+                "activeDuration" : 546.31950509548187,
+                "metrics" : {
+                  "heartRateAverage" : {
+                    "sampleCount" : 109,
+                    "qty" : 172.93577981651376,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm"
+                  },
+                  "paceMile" : {
+                    "qty" : 546.31950509548187,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 546.31950509548187,
+                    "qty" : 1609.3440000000001
+                  },
+                  "heartRateMaximum" : {
+                    "qty" : 187,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 109
+                  },
+                  "speed" : {
+                    "qty" : 2.9457926817361759,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 143,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 109,
+                    "units" : "bpm"
+                  },
+                  "paceKilometre" : {
+                    "qty" : 339.46720222368981,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 148.14107042652546,
+                    "coveredDuration" : 546.31950509548187,
+                    "units" : "kcal"
+                  }
+                }
+              },
+              {
+                "boundaryKind" : "interval",
+                "end" : "2026-12-10 16:04:16 +0100",
+                "activeDuration" : 53.680843830108643,
+                "index" : 2,
+                "metrics" : {
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "qty" : 180,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 12
+                  },
+                  "paceKilometre" : {
+                    "qty" : 353.16903099714892,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "sampleCount" : 12,
+                    "qty" : 167
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 151.99759638761191,
+                    "coveredDuration" : 53.680843830108643,
+                    "units" : "m"
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 568.3704610210757,
+                    "units" : "s\/mi"
+                  },
+                  "activeEnergy" : {
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 15.251420584178334,
+                    "coveredDuration" : 53.680843830108643
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 175.25,
+                    "sampleCount" : 12,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "speed" : {
+                    "qty" : 2.831505347953549,
+                    "origin" : "activeTimeCalculation",
+                    "units" : "m\/s"
+                  }
+                },
+                "boundaryOrigin" : "distanceInterpolation",
+                "isPartial" : true,
+                "start" : "2026-12-10 16:03:22 +0100",
+                "elapsedDuration" : 53.680843830108643
+              }
+            ]
+          },
+          {
+            "distanceType" : "walkingRunning",
+            "boundaryOrigin" : "distanceInterpolation",
+            "items" : [
+              {
+                "end" : "2026-12-10 16:07:16 +0100",
+                "index" : 1,
+                "isPartial" : true,
+                "start" : "2026-12-10 16:04:16 +0100",
+                "elapsedDuration" : 179.99960708618164,
+                "boundaryKind" : "interval",
+                "metrics" : {
+                  "heartRateMinimum" : {
+                    "qty" : 137,
+                    "sampleCount" : 27,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 27,
+                    "units" : "bpm",
+                    "qty" : 173
+                  },
+                  "speed" : {
+                    "qty" : 1.8536805587157292,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "coveredDuration" : 179.99960708618164,
+                    "qty" : 333.66177223212492,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "qty" : 868.18842245127132,
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 539.4672751451966,
+                    "units" : "s\/km"
+                  },
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 27,
+                    "qty" : 152.4814814814815,
+                    "units" : "bpm"
+                  },
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "kcal",
+                    "qty" : 27.206511897502764,
+                    "coveredDuration" : 179.99960708618164
+                  }
+                },
+                "boundaryOrigin" : "distanceInterpolation",
+                "activeDuration" : 179.99960708618164
+              }
+            ],
+            "activityId" : "FCA99EAC-DDB0-40F1-B134-813B3C9AE9EE",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "km"
+            }
+          },
+          {
+            "boundaryOrigin" : "distanceInterpolation",
+            "activityId" : "FCA99EAC-DDB0-40F1-B134-813B3C9AE9EE",
+            "items" : [
+              {
+                "isPartial" : true,
+                "start" : "2026-12-10 16:04:16 +0100",
+                "index" : 1,
+                "activeDuration" : 179.99960708618164,
+                "elapsedDuration" : 179.99960708618164,
+                "boundaryKind" : "interval",
+                "end" : "2026-12-10 16:07:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation",
+                "metrics" : {
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 27,
+                    "origin" : "sampleSummary",
+                    "qty" : 152.4814814814815
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 27,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 173
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 137,
+                    "sampleCount" : 27,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 333.66177223212492,
+                    "units" : "m",
+                    "coveredDuration" : 179.99960708618164
+                  },
+                  "paceMile" : {
+                    "qty" : 868.18842245127132,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 539.4672751451966
+                  },
+                  "activeEnergy" : {
+                    "units" : "kcal",
+                    "coveredDuration" : 179.99960708618164,
+                    "qty" : 27.206511897502764,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "qty" : 1.8536805587157292,
+                    "origin" : "activeTimeCalculation"
+                  }
+                }
+              }
+            ],
+            "distanceType" : "walkingRunning",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "mi"
+            }
+          },
+          {
+            "boundaryOrigin" : "distanceInterpolation",
+            "activityId" : "BE5299C7-A901-4461-838A-BE5F85301AB7",
+            "distanceType" : "walkingRunning",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "km"
+            },
+            "items" : [
+              {
+                "start" : "2026-12-10 16:07:16 +0100",
+                "index" : 1,
+                "elapsedDuration" : 344.06541407108307,
+                "boundaryOrigin" : "distanceInterpolation",
+                "metrics" : {
+                  "distance" : {
+                    "coveredDuration" : 344.06541407108307,
+                    "qty" : 1000,
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m"
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 159,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "sampleCount" : 67
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 174.22388059701493,
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 67,
+                    "units" : "bpm"
+                  },
+                  "heartRateMaximum" : {
+                    "sampleCount" : 67,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 187
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 553.71960974281319,
+                    "units" : "s\/mi"
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 344.06541407108307,
+                    "units" : "s\/km"
+                  },
+                  "activeEnergy" : {
+                    "coveredDuration" : 344.06541407108307,
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 87.958650493807113
+                  },
+                  "speed" : {
+                    "qty" : 2.9064240667717982,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "end" : "2026-12-10 16:13:00 +0100",
+                "activeDuration" : 344.06541407108307,
+                "isPartial" : false,
+                "boundaryKind" : "interval"
+              },
+              {
+                "elapsedDuration" : 255.93484890460968,
+                "boundaryKind" : "interval",
+                "metrics" : {
+                  "activeEnergy" : {
+                    "coveredDuration" : 255.93484890460968,
+                    "units" : "kcal",
+                    "qty" : 77.806639694385126,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 177,
+                    "sampleCount" : 51,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 338.13190283846831
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 189,
+                    "sampleCount" : 51
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/mi",
+                    "qty" : 544.17054904167196
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 756.90831523482234,
+                    "coveredDuration" : 255.93484890460968
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "qty" : 183.07843137254903,
+                    "sampleCount" : 51,
+                    "origin" : "sampleSummary"
+                  },
+                  "speed" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "m\/s",
+                    "qty" : 2.9574257607916934
+                  }
+                },
+                "boundaryOrigin" : "distanceInterpolation",
+                "activeDuration" : 255.93484890460968,
+                "start" : "2026-12-10 16:13:00 +0100",
+                "isPartial" : true,
+                "index" : 2,
+                "end" : "2026-12-10 16:17:16 +0100"
+              }
+            ]
+          },
+          {
+            "distanceType" : "walkingRunning",
+            "activityId" : "BE5299C7-A901-4461-838A-BE5F85301AB7",
+            "boundaryOrigin" : "distanceInterpolation",
+            "targetDistance" : {
+              "units" : "mi",
+              "qty" : 1
+            },
+            "items" : [
+              {
+                "isPartial" : false,
+                "metrics" : {
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "kcal",
+                    "coveredDuration" : 551.18278527259827,
+                    "qty" : 151.28662715277255
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 551.18278527259827,
+                    "units" : "m",
+                    "qty" : 1609.3440000000001
+                  },
+                  "paceKilometre" : {
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 342.48910442552881
+                  },
+                  "speed" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "m\/s",
+                    "qty" : 2.9198009136008616
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 159,
+                    "units" : "bpm",
+                    "sampleCount" : 108,
+                    "origin" : "sampleSummary"
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "qty" : 189,
+                    "units" : "bpm",
+                    "sampleCount" : 108
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 108,
+                    "origin" : "sampleSummary",
+                    "qty" : 177.84259259259258
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "qty" : 551.18278527259827,
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "elapsedDuration" : 551.18278527259827,
+                "boundaryKind" : "interval",
+                "start" : "2026-12-10 16:07:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation",
+                "index" : 1,
+                "end" : "2026-12-10 16:16:27 +0100",
+                "activeDuration" : 551.18278527259827
+              },
+              {
+                "metrics" : {
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "sampleCount" : 10,
+                    "qty" : 182,
+                    "origin" : "sampleSummary"
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 48.817477703094482,
+                    "qty" : 147.56431523482226
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 330.82170052705618,
+                    "units" : "s\/km"
+                  },
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 48.817477703094482,
+                    "qty" : 14.478663035419686,
+                    "units" : "kcal"
+                  },
+                  "heartRateMinimum" : {
+                    "sampleCount" : 10,
+                    "qty" : 178,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm"
+                  },
+                  "paceMile" : {
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 532.40591881301475,
+                    "units" : "s\/mi"
+                  },
+                  "speed" : {
+                    "qty" : 3.0227763124572151,
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateAverage" : {
+                    "units" : "bpm",
+                    "sampleCount" : 10,
+                    "qty" : 180.30000000000001,
+                    "origin" : "sampleSummary"
+                  }
+                },
+                "start" : "2026-12-10 16:16:27 +0100",
+                "boundaryKind" : "interval",
+                "boundaryOrigin" : "distanceInterpolation",
+                "activeDuration" : 48.817477703094482,
+                "isPartial" : true,
+                "elapsedDuration" : 48.817477703094482,
+                "end" : "2026-12-10 16:17:16 +0100",
+                "index" : 2
+              }
+            ]
+          },
+          {
+            "items" : [
+              {
+                "activeDuration" : 179.99992692470551,
+                "metrics" : {
+                  "activeEnergy" : {
+                    "qty" : 29.766733760071361,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 179.99992692470551,
+                    "units" : "kcal"
+                  },
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "qty" : 184
+                  },
+                  "paceKilometre" : {
+                    "qty" : 574.88501672104269,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "coveredDuration" : 179.99992692470551,
+                    "qty" : 313.10596326090842,
+                    "origin" : "sampleOverlapEstimate"
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 1.7394782798544222
+                  },
+                  "paceMile" : {
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 925.18775234990972
+                  },
+                  "heartRateMinimum" : {
+                    "qty" : 137,
+                    "sampleCount" : 36,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary"
+                  },
+                  "heartRateAverage" : {
+                    "qty" : 155.63888888888889,
+                    "sampleCount" : 36,
+                    "origin" : "sampleSummary",
+                    "units" : "bpm"
+                  }
+                },
+                "end" : "2026-12-10 16:20:16 +0100",
+                "boundaryKind" : "interval",
+                "elapsedDuration" : 179.99992692470551,
+                "index" : 1,
+                "boundaryOrigin" : "distanceInterpolation",
+                "isPartial" : true,
+                "start" : "2026-12-10 16:17:16 +0100"
+              }
+            ],
+            "activityId" : "05C05D9F-7D80-43F5-9158-44A105EB8DD0",
+            "distanceType" : "walkingRunning",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "km"
+            },
+            "boundaryOrigin" : "distanceInterpolation"
+          },
+          {
+            "items" : [
+              {
+                "index" : 1,
+                "activeDuration" : 179.99992692470551,
+                "isPartial" : true,
+                "metrics" : {
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 179.99992692470551,
+                    "units" : "m",
+                    "qty" : 313.10596326090842
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "units" : "bpm",
+                    "qty" : 137
+                  },
+                  "heartRateMaximum" : {
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "qty" : 184
+                  },
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "sampleCount" : 36,
+                    "units" : "bpm",
+                    "qty" : 155.63888888888889
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 1.7394782798544222
+                  },
+                  "activeEnergy" : {
+                    "qty" : 29.766733760071361,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 179.99992692470551,
+                    "units" : "kcal"
+                  },
+                  "paceMile" : {
+                    "qty" : 925.18775234990972,
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/mi"
+                  },
+                  "paceKilometre" : {
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/km",
+                    "qty" : 574.88501672104269
+                  }
+                },
+                "start" : "2026-12-10 16:17:16 +0100",
+                "elapsedDuration" : 179.99992692470551,
+                "boundaryKind" : "interval",
+                "end" : "2026-12-10 16:20:16 +0100",
+                "boundaryOrigin" : "distanceInterpolation"
+              }
+            ],
+            "activityId" : "05C05D9F-7D80-43F5-9158-44A105EB8DD0",
+            "targetDistance" : {
+              "qty" : 1,
+              "units" : "mi"
+            },
+            "distanceType" : "walkingRunning",
+            "boundaryOrigin" : "distanceInterpolation"
+          },
+          {
+            "items" : [
+              {
+                "metrics" : {
+                  "heartRateAverage" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 146,
+                    "sampleCount" : 7
+                  },
+                  "activeEnergy" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "qty" : 4.4903281790556093,
+                    "units" : "kcal",
+                    "coveredDuration" : 30.794321060180664
+                  },
+                  "distance" : {
+                    "origin" : "sampleOverlapEstimate",
+                    "units" : "m",
+                    "qty" : 52.016841452328322,
+                    "coveredDuration" : 30.794320940971375
+                  },
+                  "paceKilometre" : {
+                    "qty" : 696.50284516359443,
+                    "units" : "s\/km",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "paceMile" : {
+                    "qty" : 1120.9126748469598,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  },
+                  "heartRateMaximum" : {
+                    "origin" : "sampleSummary",
+                    "units" : "bpm",
+                    "qty" : 149,
+                    "sampleCount" : 7
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 1.4357443145334463
+                  },
+                  "heartRateMinimum" : {
+                    "origin" : "sampleSummary",
+                    "qty" : 140,
+                    "sampleCount" : 7,
+                    "units" : "bpm"
+                  }
+                },
+                "boundaryKind" : "interval",
+                "start" : "2026-12-10 16:20:16 +0100",
+                "isPartial" : true,
+                "index" : 1,
+                "activeDuration" : 36.229878067970276,
+                "boundaryOrigin" : "distanceInterpolation",
+                "elapsedDuration" : 36.229878067970276,
+                "end" : "2026-12-10 16:20:52 +0100"
+              }
+            ],
+            "distanceType" : "walkingRunning",
+            "activityId" : "1BE16000-9407-4A85-9CAD-0100B4C3A8B7",
+            "boundaryOrigin" : "distanceInterpolation",
+            "targetDistance" : {
+              "units" : "km",
+              "qty" : 1
+            }
+          },
+          {
+            "items" : [
+              {
+                "metrics" : {
+                  "heartRateMaximum" : {
+                    "sampleCount" : 7,
+                    "units" : "bpm",
+                    "origin" : "sampleSummary",
+                    "qty" : 149
+                  },
+                  "activeEnergy" : {
+                    "units" : "kcal",
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 30.794321060180664,
+                    "qty" : 4.4903281790556093
+                  },
+                  "heartRateMinimum" : {
+                    "sampleCount" : 7,
+                    "units" : "bpm",
+                    "qty" : 140,
+                    "origin" : "sampleSummary"
+                  },
+                  "paceKilometre" : {
+                    "qty" : 696.50284516359443,
+                    "origin" : "activeTimeCalculation",
+                    "units" : "s\/km"
+                  },
+                  "speed" : {
+                    "units" : "m\/s",
+                    "origin" : "activeTimeCalculation",
+                    "qty" : 1.4357443145334463
+                  },
+                  "distance" : {
+                    "units" : "m",
+                    "qty" : 52.016841452328322,
+                    "origin" : "sampleOverlapEstimate",
+                    "coveredDuration" : 30.794320940971375
+                  },
+                  "heartRateAverage" : {
+                    "sampleCount" : 7,
+                    "origin" : "sampleSummary",
+                    "qty" : 146,
+                    "units" : "bpm"
+                  },
+                  "paceMile" : {
+                    "qty" : 1120.9126748469598,
+                    "units" : "s\/mi",
+                    "origin" : "activeTimeCalculation"
+                  }
+                },
+                "end" : "2026-12-10 16:20:52 +0100",
+                "index" : 1,
+                "boundaryOrigin" : "distanceInterpolation",
+                "elapsedDuration" : 36.229878067970276,
+                "activeDuration" : 36.229878067970276,
+                "boundaryKind" : "interval",
+                "isPartial" : true,
+                "start" : "2026-12-10 16:20:16 +0100"
+              }
+            ],
+            "activityId" : "1BE16000-9407-4A85-9CAD-0100B4C3A8B7",
+            "targetDistance" : {
+              "units" : "mi",
+              "qty" : 1
+            },
+            "boundaryOrigin" : "distanceInterpolation",
+            "distanceType" : "walkingRunning"
+          }
+        ],
+        "segments" : [
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 1,
+            "activeDuration" : 452.54385995864868,
+            "start" : "2026-12-10 15:27:46 +0100",
+            "boundaryKind" : "interval",
+            "eventIndex" : 1,
+            "end" : "2026-12-10 15:35:19 +0100",
+            "elapsedDuration" : 452.54385995864868,
+            "metrics" : {
+              "heartRateMinimum" : {
+                "qty" : 100,
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "sampleCount" : 90
+              },
+              "heartRateAverage" : {
+                "qty" : 141.92222222222222,
+                "sampleCount" : 90,
+                "units" : "bpm",
+                "origin" : "sampleSummary"
+              },
+              "heartRateMaximum" : {
+                "qty" : 150,
+                "origin" : "sampleSummary",
+                "sampleCount" : 90,
+                "units" : "bpm"
+              },
+              "activeEnergy" : {
+                "qty" : 87.995526964305597,
+                "units" : "kcal",
+                "origin" : "sampleOverlapEstimate",
+                "coveredDuration" : 452.54385995864868
+              }
+            }
+          },
+          {
+            "eventIndex" : 2,
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 2,
+            "boundaryKind" : "interval",
+            "metrics" : {
+              "heartRateMinimum" : {
+                "qty" : 100,
+                "sampleCount" : 147,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              },
+              "heartRateAverage" : {
+                "sampleCount" : 147,
+                "qty" : 143.95238095238096,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "qty" : 151,
+                "sampleCount" : 147
+              },
+              "activeEnergy" : {
+                "qty" : 147.10024000706812,
+                "origin" : "sampleOverlapEstimate",
+                "units" : "kcal",
+                "coveredDuration" : 737.54261040687561
+              }
+            },
+            "elapsedDuration" : 737.54261040687561,
+            "end" : "2026-12-10 15:40:04 +0100",
+            "activeDuration" : 737.54261040687561,
+            "start" : "2026-12-10 15:27:46 +0100"
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "eventIndex" : 3,
+            "start" : "2026-12-10 15:35:19 +0100",
+            "elapsedDuration" : 446.86499536037445,
+            "activeDuration" : 446.86499536037445,
+            "metrics" : {
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "sampleCount" : 90,
+                "qty" : 163
+              },
+              "heartRateAverage" : {
+                "qty" : 149.21111111111111,
+                "sampleCount" : 90,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              },
+              "heartRateMinimum" : {
+                "origin" : "sampleSummary",
+                "qty" : 143,
+                "sampleCount" : 90,
+                "units" : "bpm"
+              },
+              "activeEnergy" : {
+                "coveredDuration" : 446.86499536037445,
+                "units" : "kcal",
+                "origin" : "sampleOverlapEstimate",
+                "qty" : 94.165227427618717
+              }
+            },
+            "boundaryKind" : "interval",
+            "end" : "2026-12-10 15:42:46 +0100",
+            "index" : 3
+          },
+          {
+            "metrics" : {
+              "activeEnergy" : {
+                "origin" : "sampleOverlapEstimate",
+                "coveredDuration" : 586.50323688983917,
+                "units" : "kcal",
+                "qty" : 158.2803510243549
+              },
+              "heartRateMaximum" : {
+                "sampleCount" : 118,
+                "qty" : 189,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              },
+              "heartRateAverage" : {
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "sampleCount" : 118,
+                "qty" : 171.13559322033899
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "sampleCount" : 118,
+                "qty" : 146
+              }
+            },
+            "boundaryKind" : "interval",
+            "elapsedDuration" : 586.50323688983917,
+            "boundaryOrigin" : "recordedEvent",
+            "activeDuration" : 586.50323688983917,
+            "start" : "2026-12-10 15:40:04 +0100",
+            "eventIndex" : 4,
+            "index" : 4,
+            "end" : "2026-12-10 15:49:50 +0100"
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval",
+            "eventIndex" : 5,
+            "metrics" : {
+              "heartRateMinimum" : {
+                "qty" : 164,
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "sampleCount" : 71
+              },
+              "activeEnergy" : {
+                "coveredDuration" : 353.54591178894043,
+                "units" : "kcal",
+                "qty" : 100.88265276950617,
+                "origin" : "sampleOverlapEstimate"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "sampleCount" : 71,
+                "origin" : "sampleSummary",
+                "qty" : 187
+              },
+              "heartRateAverage" : {
+                "units" : "bpm",
+                "sampleCount" : 71,
+                "qty" : 176.52112676056339,
+                "origin" : "sampleSummary"
+              }
+            },
+            "start" : "2026-12-10 15:42:46 +0100",
+            "end" : "2026-12-10 15:48:39 +0100",
+            "index" : 5,
+            "elapsedDuration" : 353.54591178894043,
+            "activeDuration" : 353.54591178894043
+          },
+          {
+            "start" : "2026-12-10 15:48:39 +0100",
+            "eventIndex" : 6,
+            "boundaryOrigin" : "recordedEvent",
+            "boundaryKind" : "interval",
+            "elapsedDuration" : 407.59745192527771,
+            "activeDuration" : 407.59745192527771,
+            "end" : "2026-12-10 15:55:27 +0100",
+            "index" : 6,
+            "metrics" : {
+              "activeEnergy" : {
+                "coveredDuration" : 407.59745192527771,
+                "qty" : 96.099856257052863,
+                "units" : "kcal",
+                "origin" : "sampleOverlapEstimate"
+              },
+              "heartRateAverage" : {
+                "units" : "bpm",
+                "sampleCount" : 82,
+                "origin" : "sampleSummary",
+                "qty" : 167.90243902439025
+              },
+              "heartRateMaximum" : {
+                "qty" : 189,
+                "sampleCount" : 82,
+                "units" : "bpm",
+                "origin" : "sampleSummary"
+              },
+              "heartRateMinimum" : {
+                "qty" : 140,
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "sampleCount" : 82
+              }
+            }
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "end" : "2026-12-10 16:00:01 +0100",
+            "boundaryKind" : "interval",
+            "start" : "2026-12-10 15:49:50 +0100",
+            "activeDuration" : 611.22621417045593,
+            "eventIndex" : 7,
+            "metrics" : {
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "sampleCount" : 123,
+                "qty" : 140,
+                "origin" : "sampleSummary"
+              },
+              "heartRateAverage" : {
+                "origin" : "sampleSummary",
+                "qty" : 166.95934959349594,
+                "sampleCount" : 123,
+                "units" : "bpm"
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "qty" : 145.56265048682798,
+                "coveredDuration" : 611.22621417045593,
+                "origin" : "sampleOverlapEstimate"
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "sampleCount" : 123,
+                "origin" : "sampleSummary",
+                "qty" : 189
+              }
+            },
+            "index" : 7,
+            "elapsedDuration" : 611.22621417045593
+          },
+          {
+            "eventIndex" : 8,
+            "metrics" : {
+              "activeEnergy" : {
+                "coveredDuration" : 332.42669820785522,
+                "units" : "kcal",
+                "qty" : 88.581405028054917,
+                "origin" : "sampleOverlapEstimate"
+              },
+              "heartRateAverage" : {
+                "origin" : "sampleSummary",
+                "sampleCount" : 66,
+                "units" : "bpm",
+                "qty" : 171.92424242424244
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "sampleCount" : 66,
+                "qty" : 162,
+                "origin" : "sampleSummary"
+              },
+              "heartRateMaximum" : {
+                "sampleCount" : 66,
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "qty" : 180
+              }
+            },
+            "activeDuration" : 332.42669820785522,
+            "end" : "2026-12-10 16:00:59 +0100",
+            "boundaryKind" : "interval",
+            "index" : 8,
+            "boundaryOrigin" : "recordedEvent",
+            "start" : "2026-12-10 15:55:27 +0100",
+            "elapsedDuration" : 332.42669820785522
+          },
+          {
+            "index" : 9,
+            "elapsedDuration" : 627.57960140705109,
+            "boundaryKind" : "interval",
+            "activeDuration" : 627.57960140705109,
+            "metrics" : {
+              "activeEnergy" : {
+                "units" : "kcal",
+                "coveredDuration" : 627.57960140705109,
+                "origin" : "sampleOverlapEstimate",
+                "qty" : 144.67729947749416
+              },
+              "heartRateAverage" : {
+                "origin" : "sampleSummary",
+                "qty" : 169.47826086956522,
+                "units" : "bpm",
+                "sampleCount" : 115
+              },
+              "heartRateMaximum" : {
+                "sampleCount" : 115,
+                "origin" : "sampleSummary",
+                "qty" : 187,
+                "units" : "bpm"
+              },
+              "heartRateMinimum" : {
+                "qty" : 137,
+                "sampleCount" : 115,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              }
+            },
+            "start" : "2026-12-10 16:00:01 +0100",
+            "boundaryOrigin" : "recordedEvent",
+            "eventIndex" : 9,
+            "end" : "2026-12-10 16:10:29 +0100"
+          },
+          {
+            "start" : "2026-12-10 16:00:59 +0100",
+            "end" : "2026-12-10 16:07:58 +0100",
+            "boundaryKind" : "interval",
+            "activeDuration" : 418.75617396831512,
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 10,
+            "metrics" : {
+              "activeEnergy" : {
+                "coveredDuration" : 418.75617396831512,
+                "origin" : "sampleOverlapEstimate",
+                "qty" : 93.620779720178405,
+                "units" : "kcal"
+              },
+              "heartRateAverage" : {
+                "sampleCount" : 73,
+                "qty" : 168.61643835616439,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              },
+              "heartRateMaximum" : {
+                "origin" : "sampleSummary",
+                "sampleCount" : 73,
+                "units" : "bpm",
+                "qty" : 187
+              },
+              "heartRateMinimum" : {
+                "sampleCount" : 73,
+                "qty" : 137,
+                "origin" : "sampleSummary",
+                "units" : "bpm"
+              }
+            },
+            "eventIndex" : 10,
+            "elapsedDuration" : 418.75617396831512
+          },
+          {
+            "start" : "2026-12-10 16:07:58 +0100",
+            "eventIndex" : 11,
+            "activeDuration" : 338.9111932516098,
+            "index" : 11,
+            "boundaryOrigin" : "recordedEvent",
+            "elapsedDuration" : 338.9111932516098,
+            "metrics" : {
+              "heartRateMinimum" : {
+                "sampleCount" : 68,
+                "units" : "bpm",
+                "qty" : 163,
+                "origin" : "sampleSummary"
+              },
+              "heartRateMaximum" : {
+                "sampleCount" : 68,
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "qty" : 189
+              },
+              "heartRateAverage" : {
+                "qty" : 176.70588235294119,
+                "sampleCount" : 68,
+                "units" : "bpm",
+                "origin" : "sampleSummary"
+              },
+              "activeEnergy" : {
+                "coveredDuration" : 338.9111932516098,
+                "qty" : 90.897360460301684,
+                "origin" : "sampleOverlapEstimate",
+                "units" : "kcal"
+              }
+            },
+            "boundaryKind" : "interval",
+            "end" : "2026-12-10 16:13:37 +0100"
+          },
+          {
+            "boundaryOrigin" : "recordedEvent",
+            "index" : 12,
+            "eventIndex" : 12,
+            "boundaryKind" : "interval",
+            "start" : "2026-12-10 16:10:29 +0100",
+            "activeDuration" : 620.49836826324463,
+            "end" : "2026-12-10 16:20:49 +0100",
+            "metrics" : {
+              "heartRateMinimum" : {
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "sampleCount" : 124,
+                "qty" : 137
+              },
+              "activeEnergy" : {
+                "units" : "kcal",
+                "origin" : "sampleOverlapEstimate",
+                "coveredDuration" : 617.94333112239838,
+                "qty" : 157.24660258176982
+              },
+              "heartRateAverage" : {
+                "sampleCount" : 124,
+                "origin" : "sampleSummary",
+                "units" : "bpm",
+                "qty" : 172.98387096774192
+              },
+              "heartRateMaximum" : {
+                "sampleCount" : 124,
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "qty" : 189
+              }
+            },
+            "elapsedDuration" : 620.49836826324463
+          },
+          {
+            "boundaryKind" : "interval",
+            "boundaryOrigin" : "recordedEvent",
+            "elapsedDuration" : 422.79959237575531,
+            "metrics" : {
+              "activeEnergy" : {
+                "origin" : "sampleOverlapEstimate",
+                "units" : "kcal",
+                "coveredDuration" : 422.79959237575531,
+                "qty" : 99.787437266664824
+              },
+              "heartRateAverage" : {
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "sampleCount" : 85,
+                "qty" : 169.12941176470588
+              },
+              "heartRateMinimum" : {
+                "origin" : "sampleSummary",
+                "sampleCount" : 85,
+                "qty" : 137,
+                "units" : "bpm"
+              },
+              "heartRateMaximum" : {
+                "origin" : "sampleSummary",
+                "sampleCount" : 85,
+                "qty" : 189,
+                "units" : "bpm"
+              }
+            },
+            "eventIndex" : 13,
+            "end" : "2026-12-10 16:20:40 +0100",
+            "index" : 13,
+            "activeDuration" : 422.79959237575531,
+            "start" : "2026-12-10 16:13:37 +0100"
+          },
+          {
+            "index" : 14,
+            "start" : "2026-12-10 16:20:40 +0100",
+            "boundaryOrigin" : "recordedEvent",
+            "eventIndex" : 14,
+            "metrics" : {
+              "activeEnergy" : {
+                "coveredDuration" : 7.3491171598434448,
+                "origin" : "sampleOverlapEstimate",
+                "units" : "kcal",
+                "qty" : 0.83689768383180763
+              },
+              "heartRateAverage" : {
+                "origin" : "sampleSummary",
+                "qty" : 140,
+                "units" : "bpm",
+                "sampleCount" : 2
+              },
+              "heartRateMaximum" : {
+                "qty" : 140,
+                "units" : "bpm",
+                "origin" : "sampleSummary",
+                "sampleCount" : 2
+              },
+              "heartRateMinimum" : {
+                "origin" : "sampleSummary",
+                "sampleCount" : 2,
+                "units" : "bpm",
+                "qty" : 140
+              }
+            },
+            "activeDuration" : 9.9041543006896973,
+            "elapsedDuration" : 9.9041543006896973,
+            "end" : "2026-12-10 16:20:49 +0100",
+            "boundaryKind" : "interval"
+          }
+        ],
+        "isIndoor" : false
+      }
+    ]
+  }
+}
