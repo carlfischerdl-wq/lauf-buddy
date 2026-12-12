@@ -112,3 +112,14 @@ input { display: block; width: 100%; margin-top: 4px; padding: 10px 12px; border
 .tabs a { flex: 1; max-width: 160px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 0; color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 600; border-radius: 10px; }
 .tabs a span { font-size: 20px; line-height: 1; }
 .tabs a.active { color: var(--accent); }
+
+/* ---------- Querformat: nur der Kreis ---------- */
+@media (orientation: landscape) and (max-height: 540px) {
+  body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  .top, .tabs, .seg, .tiles, .sub, .link { display: none; }
+  main { max-width: none; padding: 0; }
+  .home { height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: center; }
+  .stage { padding: 0; }
+  .big { width: min(86dvh, 86vw); }
+  .big .lbl { font-size: min(15dvh, 64px); }
+}

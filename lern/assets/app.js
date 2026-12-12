@@ -51,7 +51,7 @@ function viewHome() {
       sub = `seit ${fmtTime(r.phaseStart)} · tippen zum Beenden`;
     }
   }
-  $app.innerHTML = `
+  $app.innerHTML = `<div class="home">
     ${r ? "" : `<div class="seg" role="tablist">
       <button data-mode="frei" class="${mode === "frei" ? "on" : ""}">Frei</button>
       <button data-mode="pomodoro" class="${mode === "pomodoro" ? "on" : ""}">Pomodoro</button>
@@ -71,7 +71,7 @@ function viewHome() {
       <div class="tile"><div class="v">${St.fmtDur(sum.today, { short: true })}</div><div class="l">heute${sum.pomToday ? ` · ${sum.pomToday} 🍅` : ""}</div></div>
       <div class="tile"><div class="v">${St.fmtDur(sum.week, { short: true })}</div><div class="l">diese Woche</div></div>
       <div class="tile"><div class="v">${sum.streak} ${sum.streak === 1 ? "Tag" : "Tage"}</div><div class="l">Serie 🔥</div></div>
-    </div>`;
+    </div></div>`;
 
   $app.querySelectorAll("[data-mode]").forEach((b) => (b.onclick = () => { mode = b.dataset.mode; try { localStorage.setItem("lern:mode", mode); } catch {} viewHome(); }));
   document.getElementById("big").onclick = () => {
@@ -182,8 +182,13 @@ function viewSettings() {
 }
 
 // ---------- Routing & Aktualisierung ----------
+// Querformat am Handy: immer nur der große Knopf
+const landscape = matchMedia("(orientation: landscape) and (max-height: 540px)");
+const showsHome = () => page === "home" || landscape.matches;
+landscape.addEventListener("change", () => render());
 function render() {
-  if (page === "stats") viewStats();
+  if (landscape.matches) viewHome();
+  else if (page === "stats") viewStats();
   else if (page === "settings") viewSettings();
   else viewHome();
 }
@@ -202,7 +207,7 @@ store.on(() => {
 setInterval(() => {
   const ev = store.tick();
   if (ev.some((e) => Date.now() - e.at < 10000)) chime(ev.at(-1).type === "focus-end" ? 3 : 2);
-  if (page === "home" && store.data.running) viewHome();
+  if (showsHome() && store.data.running) viewHome();
 }, 1000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { store.tick(); render(); } });
 addEventListener("hashchange", route);
